@@ -27,8 +27,8 @@ public class Pizza {
         this.hasChicken = chicken;
     }
 
-    public void cook(){
-        System.out.println(name + " is cooked!");
+    public void cooking(){
+        System.out.println(name + " is cooked! It's size is " + size + "cm.");
     }
 
     public void setName(String name){ this.name = name; }
