@@ -10,4 +10,6 @@ void main() {
     cheesePizza.setSize(30);
     cheesePizza.setHasCheese(true);
     cheesePizza.cooking();
+
+    System.out.println(Pizza.getCount());
 }
