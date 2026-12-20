@@ -17,7 +17,7 @@ public class Pizza {
 
     public Pizza(String name, int size, boolean sauce, boolean cheese, boolean pepperoni, boolean tomato, boolean sausage, boolean chicken){
         this.name = name;
-        this.size = size;
+        setSize(size);
         this.hasSauce = sauce;
         this.hasCheese = cheese;
         this.hasPepperoni = pepperoni;
@@ -43,7 +43,13 @@ public class Pizza {
     public void setName(String name){ this.name = name; }
     public String getName(){ return this.name; }
 
-    public void setSize(int size){ this.size = size; }
+    public void setSize(int size){
+        if(size >= 15){
+            this.size = size;
+        }else{
+            System.out.println("Pizza size too small.");
+        }
+    }
     public int getSize(){return this.size;}
 
     public void setHasCheese(boolean hasCheese){this.hasCheese = hasCheese;}
