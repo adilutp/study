@@ -1,4 +1,5 @@
 import restaurantfoods.Pizza;
+import restaurantfoods.Burger;
 import restaurantfoods.Chef;
 
 void main() {
@@ -10,4 +11,9 @@ void main() {
     cheesePizza.checkToppings();
     cheesePizza.makeLactoseIntolerantFriendly();
 
+    Burger bigMac = new Burger();
+    bigMac.setName("Big Mac");
+    bigMac.setHasBeef(true);
+    bigMac.setHasCheese(true);
+    System.out.println(Burger.getCount() + ((Burger.getCount() == 1) ? " burger." : " burgers."));
 }
