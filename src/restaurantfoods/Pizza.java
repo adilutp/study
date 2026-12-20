@@ -9,13 +9,10 @@ public class Pizza {
     private boolean hasTomato;
     private boolean hasSausage;
     private boolean hasChicken;
-    private static int count;
 
-    public Pizza(String name){
-        this.name = name;
+    public Pizza(){
         hasSauce = true;
         hasCheese = true;
-        count++;
     }
 
     public Pizza(String name, int size, boolean sauce, boolean cheese, boolean pepperoni, boolean tomato, boolean sausage, boolean chicken){
@@ -27,11 +24,20 @@ public class Pizza {
         this.hasTomato = tomato;
         this.hasSausage = sausage;
         this.hasChicken = chicken;
-        count++;
     }
 
-    public void cooking(){
-        System.out.println(name + " is cooked! It's size is " + size + "cm.");
+    public void checkToppings(){
+        int toppings = ((hasPepperoni ? 1 : 0) + (hasChicken ? 1 : 0) + (hasTomato ? 1 : 0) + (hasSausage ? 1 : 0));
+        if(toppings == 1){
+            System.out.println(name + " has 1 topping.");
+        }else{
+            System.out.println(name + " has " + toppings + " toppings.");
+        }
+    }
+
+    public void makeLactoseIntolerantFriendly(){
+        hasCheese = false;
+        System.out.println(name + " won't have cheese anymore.");
     }
 
     public void setName(String name){ this.name = name; }
@@ -58,6 +64,4 @@ public class Pizza {
     public void setHasChicken(boolean hasChicken){this.hasChicken = hasChicken;}
     public boolean getHasChicken(){return hasChicken;}
 
-    public static void setCount(int count){Pizza.count = count;}
-    public static int getCount(){return count;}
 }
