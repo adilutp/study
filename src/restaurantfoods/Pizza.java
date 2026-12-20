@@ -1,4 +1,4 @@
-package foods;
+package restaurantfoods;
 
 public class Pizza {
     private String name;
