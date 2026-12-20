@@ -10,10 +10,8 @@ public class Burger {
     private boolean hasCheese;
     private boolean hasPickles;
     private boolean hasTomato;
-    private static int count;
 
     public Burger(){
-        count++;
     }
 
     public Burger(String name, int cost, boolean hasChicken, boolean hasBeef, boolean hasTofu, boolean hasSauce, boolean hasCheese, boolean hasPickles, boolean hasTomato){
@@ -26,7 +24,6 @@ public class Burger {
         this.hasCheese = hasCheese;
         this.hasPickles = hasPickles;
         this.hasTomato = hasTomato;
-        count++;
     }
 
     public void checkTimeToCook(){
@@ -67,7 +64,5 @@ public class Burger {
     public void setHasTofu(boolean hasTofu){this.hasTofu = hasTofu;}
     public boolean getHasTofu(){return hasTofu;}
 
-    public static void setCount(int count){Burger.count = count;}
-    public static int getCount(){return count;}
 
 }

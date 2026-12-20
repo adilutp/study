@@ -15,5 +15,5 @@ void main() {
     bigMac.setName("Big Mac");
     bigMac.setHasBeef(true);
     bigMac.setHasCheese(true);
-    System.out.println(Burger.getCount() + ((Burger.getCount() == 1) ? " burger." : " burgers."));
+
 }
