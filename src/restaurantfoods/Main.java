@@ -16,4 +16,9 @@ void main() {
     bigMac.setHasBeef(true);
     bigMac.setHasCheese(true);
 
+    Chef adam = new Chef("Adam", 100000, 180.1F, true, false);
+    System.out.println(Chef.getCount() + ((Chef.getCount() == 1) ? " chef." : " chefs."));
+    adam.checkSkills();
+    adam.trainingCamp();
+    adam.checkSkills();
 }
