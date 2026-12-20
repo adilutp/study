@@ -1,4 +1,4 @@
-import pizza.Pizza;
+import foods.Pizza;
 
 void main() {
     Pizza pepperoniPizza = new Pizza("Pepperoni pizza", 20, true, true, true, false, false, false);
