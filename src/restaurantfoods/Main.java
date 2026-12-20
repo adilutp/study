@@ -15,6 +15,7 @@ void main() {
     bigMac.setName("Big Mac");
     bigMac.setHasBeef(true);
     bigMac.setHasCheese(true);
+    bigMac.checkTimeToCook();
 
     Chef adam = new Chef("Adam", 100000, 180.1F, true, false);
     System.out.println(Chef.getCount() + ((Chef.getCount() == 1) ? " chef." : " chefs."));
