@@ -26,8 +26,8 @@ public class Burger {
         this.hasTomato = hasTomato;
     }
 
-    public void checkTimeToCook(){
-        System.out.println(name + " will take " + ((hasChicken ? 2 : 0) + (hasBeef ? 2 : 0) + (hasTofu ? 2 : 0)) + " minutes to cook.");
+    public int checkTimeToCook(){
+        return ((hasChicken ? 2 : 0) + (hasBeef ? 2 : 0) + (hasTofu ? 2 : 0));
     }
     public void convertToVegan(){
         hasChicken = false;
