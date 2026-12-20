@@ -1,4 +1,5 @@
 package restaurantfoods;
 
-public class cooks {
+public class Chef {
+
 }
