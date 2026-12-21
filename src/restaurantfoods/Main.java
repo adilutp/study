@@ -7,7 +7,7 @@ public class Main {
         System.out.println("------------------------------");
 
         Pizza pepperoniPizza = new Pizza("Pepperoni pizza", 20, true, true, true, false, false, false);
-        System.out.println(pepperoniPizza.getToppings());
+        System.out.println(pepperoniPizza.describeToppings());
         System.out.println(pepperoniPizza.getName());
         pepperoniPizza.makeLactoseIntolerantFriendly();
         pepperoniPizza.printInfo();

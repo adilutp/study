@@ -30,7 +30,7 @@ public class Pizza {
         this.hasChicken = chicken;
     }
 
-    public String getToppings(){
+    public String describeToppings(){
         int toppings = ((hasPepperoni ? 1 : 0) + (hasChicken ? 1 : 0) + (hasTomato ? 1 : 0) + (hasSausage ? 1 : 0));
         if(toppings == 1){
             return name + " has 1 topping.";
