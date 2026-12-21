@@ -7,7 +7,8 @@ public class Main {
         System.out.println("------------------------------");
 
         Pizza pepperoniPizza = new Pizza("Pepperoni pizza", 20, true, true, true, false, false, false);
-        pepperoniPizza.checkToppings();
+        System.out.println(pepperoniPizza.getToppings());
+        System.out.println(pepperoniPizza.getName());
         pepperoniPizza.makeLactoseIntolerantFriendly();
         pepperoniPizza.printInfo();
 
@@ -16,6 +17,7 @@ public class Main {
         cheesePizza.printInfo();
         cheesePizza.setName("Cheesy pizza");
         cheesePizza.setSize(-30);
+        cheesePizza.setSize(35);
         cheesePizza.setHasTomato(true);
         System.out.println("Pizza After Setters:");
         cheesePizza.printInfo();

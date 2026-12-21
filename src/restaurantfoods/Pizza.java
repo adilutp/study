@@ -28,12 +28,12 @@ public class Pizza {
         this.hasChicken = chicken;
     }
 
-    public void checkToppings(){
+    public String getToppings(){
         int toppings = ((hasPepperoni ? 1 : 0) + (hasChicken ? 1 : 0) + (hasTomato ? 1 : 0) + (hasSausage ? 1 : 0));
         if(toppings == 1){
-            System.out.println(name + " has 1 topping.");
+            return name + " has 1 topping.";
         }else{
-            System.out.println(name + " has " + toppings + " toppings.");
+            return name + " has " + toppings + " toppings.";
         }
     }
 
