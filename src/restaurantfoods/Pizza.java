@@ -11,11 +11,13 @@ public class Pizza {
     private boolean hasChicken;
 
     public Pizza(){
+        System.out.println("\nCreated new Pizza.");
         hasSauce = true;
         hasCheese = true;
     }
 
     public Pizza(String name, int size, boolean sauce, boolean cheese, boolean pepperoni, boolean tomato, boolean sausage, boolean chicken){
+        System.out.println("\nCreated new Pizza.");
         this.name = name;
         setSize(size);
         this.hasSauce = sauce;

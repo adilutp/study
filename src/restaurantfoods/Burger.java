@@ -12,9 +12,12 @@ public class Burger {
     private boolean hasTomato;
 
     public Burger(){
+        System.out.println("\nCreated new Burger.");
+
     }
 
     public Burger(String name, int cost, boolean hasChicken, boolean hasBeef, boolean hasTofu, boolean hasSauce, boolean hasCheese, boolean hasPickles, boolean hasTomato){
+        System.out.println("\nCreated new Burger.");
         this.name = name;
         this.cost = cost;
         this.hasChicken = hasChicken;

@@ -9,10 +9,12 @@ public class Chef {
     private static int count;
 
     public Chef(){
+        System.out.println("\nCreated new Chef.");
         count++;
     }
 
     public Chef(String name, int salary, float height, boolean canCookPizza, boolean canCookBurger){
+        System.out.println("\nCreated new Chef.");
         this.name = name;
         this.salary = salary;
         this.height = height;
