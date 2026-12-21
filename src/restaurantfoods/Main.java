@@ -26,6 +26,7 @@ public class Main {
         cheeseburger.convertToVegan();
         Burger bigMac = new Burger();
         bigMac.setName("Big Mac");
+        System.out.println(bigMac.getName());
         bigMac.setHasBeef(true);
         bigMac.setHasCheese(true);
         System.out.println("Burger will take " + bigMac.checkTimeToCook() + " minutes to cook.");
