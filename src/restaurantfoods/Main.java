@@ -1,7 +1,9 @@
 package restaurantfoods;
+import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
         System.out.println("------------------------------");
 
         Pizza pepperoniPizza = new Pizza("Pepperoni pizza", 20, true, true, true, false, false, false);
@@ -26,10 +28,40 @@ public class Main {
         bigMac.setHasCheese(true);
         System.out.println("Burger will take " + bigMac.checkTimeToCook() + " minutes to cook.");
 
-        Chef adam = new Chef("Adam", 100000, 180.1F, true, false);
+        System.out.println("\nCreate a Chef");
+        System.out.print("Enter chef name: ");
+        String name = sc.nextLine();
+        System.out.println("Enter chef salary: ");
+        int salary = sc.nextInt();
+        System.out.println("Enter chef height: ");
+        float height = sc.nextFloat();
+        System.out.println("Can he cook Pizza? (true or false): ");
+        boolean canCookPizza = sc.nextBoolean();
+        System.out.println("Can he cook Burgers? (true or false): ");
+        boolean canCookBurger = sc.nextBoolean();
+        Chef userChef = new Chef(name, salary, height, canCookPizza, canCookBurger);
+        System.out.println("Created chef: " + userChef.getName());
+        while(true){
+            System.out.println("Check skills - 1, Train chef - 2, Exit - 3:");
+            int choice = sc.nextInt();
+            if(choice == 1){
+                userChef.checkSkills();
+            }else if(choice == 2){
+                userChef.trainingCamp();
+            } else if(choice == 3){
+                System.out.println("Closed.");
+                break;
+            }
+        }
+        Chef adam = new Chef("Adam", 100000, 180.1f, true, true);
+        Chef rookie = new Chef();
+        rookie.setName("Leo");
+        rookie.setSalary(45000);
+        rookie.setHeight(172.5F);
+        Chef[] chefs = {adam, userChef, rookie};
+        Chef.printChefs(chefs);
         System.out.println(Chef.getCount() + ((Chef.getCount() == 1) ? " chef." : " chefs."));
-        adam.checkSkills();
-        adam.trainingCamp();
-        adam.checkSkills();
+
+        sc.close();
     }
 }

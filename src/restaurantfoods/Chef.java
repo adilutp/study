@@ -40,6 +40,17 @@ public class Chef {
 
     }
 
+    public static void printChefs(Chef[] chefs){
+        System.out.println("\n--- All Chefs ---");
+        for (Chef chef : chefs) {
+            System.out.println(chef.getName()
+                    + " | Salary: " + chef.getSalary()
+                    + " | Height: " + chef.getHeight());
+            chef.checkSkills();
+            chef.trainingCamp();
+        }
+    }
+
     public void setName(String name){this.name = name;}
     public String getName(){return this.name;}
 
