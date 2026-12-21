@@ -23,9 +23,10 @@ public class Chef {
         count++;
     }
 
-    public void checkSkills(){
-        System.out.println(name + " can cook " + (canCookBurger ? (canCookPizza ? "Burgers and Pizzas." : "Burgers.") : (canCookPizza ? "Pizzas." : "Nothing.")));
+    public String getSkills(){
+        return name + " can cook " + (canCookBurger ? (canCookPizza ? "Burgers and Pizzas." : "Burgers.") : (canCookPizza ? "Pizzas." : "Nothing."));
     }
+
 
     public void trainingCamp(){
         if(canCookPizza && canCookBurger){
@@ -40,13 +41,13 @@ public class Chef {
 
     }
 
-    public static void printChefs(Chef[] chefs){
+    public static void printAndTrainChefs(Chef[] chefs){
         System.out.println("\n--- All Chefs ---");
         for (Chef chef : chefs) {
             System.out.println(chef.getName()
                     + " | Salary: " + chef.getSalary()
                     + " | Height: " + chef.getHeight());
-            chef.checkSkills();
+            System.out.println(chef.getSkills());
             chef.trainingCamp();
         }
     }
@@ -66,7 +67,6 @@ public class Chef {
     public void setCanCookBurger(boolean canCookBurger){this.canCookBurger = canCookBurger;}
     public boolean getCanCookBurger(){return canCookBurger;}
 
-    public static void setCount(int count){Chef.count = count;}
     public static int getCount(){return count;}
 
 }
