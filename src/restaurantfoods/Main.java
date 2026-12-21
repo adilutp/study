@@ -23,7 +23,9 @@ public class Main {
         cheesePizza.printInfo();
 
         Burger cheeseburger = new Burger("Cheeseburger", 1500, false, true, false, true, true, true, true);
+        cheeseburger.printInfo();
         cheeseburger.convertToVegan();
+        cheeseburger.printInfo();
         Burger bigMac = new Burger();
         bigMac.setName("Big Mac");
         System.out.println(bigMac.getName());

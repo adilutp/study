@@ -32,6 +32,10 @@ public class Burger {
     public int checkTimeToCook(){
         return ((hasChicken ? 2 : 0) + (hasBeef ? 2 : 0) + (hasTofu ? 2 : 0));
     }
+
+    public void printInfo(){
+        System.out.println("Beef: " + hasBeef + ", Chicken: " + hasChicken +  ", Tofu: " + hasTofu);
+    }
     public void convertToVegan(){
         hasChicken = false;
         hasBeef = false;
