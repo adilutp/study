@@ -2,13 +2,21 @@ package restaurantfoods;
 
 public class Main {
     public static void main(String[] args) {
+        System.out.println("------------------------------");
+
         Pizza pepperoniPizza = new Pizza("Pepperoni pizza", 20, true, true, true, false, false, false);
+        pepperoniPizza.checkToppings();
+        pepperoniPizza.makeLactoseIntolerantFriendly();
+        pepperoniPizza.printInfo();
+
         Pizza cheesePizza = new Pizza();
+        System.out.println("\nPizza Before Setters:");
+        cheesePizza.printInfo();
         cheesePizza.setName("Cheesy pizza");
-        cheesePizza.setSize(30);
+        cheesePizza.setSize(-30);
         cheesePizza.setHasTomato(true);
-        cheesePizza.checkToppings();
-        cheesePizza.makeLactoseIntolerantFriendly();
+        System.out.println("Pizza After Setters:");
+        cheesePizza.printInfo();
 
         Burger cheeseburger = new Burger("Cheeseburger", 1500, false, true, false, true, true, true, true);
         cheeseburger.convertToVegan();

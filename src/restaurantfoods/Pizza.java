@@ -42,6 +42,17 @@ public class Pizza {
         System.out.println(name + " won't have cheese anymore.");
     }
 
+    public void printInfo(){
+        System.out.println("Name: " + name
+                + " | Size: " + size
+                + " | Sauce: " + hasSauce
+                + " | Cheese: " + hasCheese
+                + " | Tomato: " + hasTomato
+                + " | Pepperoni: " + hasPepperoni
+                + " | Sausage: " + hasSausage
+                + " | Chicken: " + hasChicken);
+    }
+
     public void setName(String name){ this.name = name; }
     public String getName(){ return this.name; }
 
@@ -49,7 +60,7 @@ public class Pizza {
         if(size >= 15){
             this.size = size;
         }else{
-            System.out.println("Pizza size too small.");
+            System.out.println("Pizza size too small (" + size + ").");
         }
     }
     public int getSize(){return this.size;}
