@@ -23,7 +23,7 @@ public class Chef {
         count++;
     }
 
-    public String getSkills(){
+    public String describeSkills(){
         return name + " can cook " + (canCookBurger ? (canCookPizza ? "Burgers and Pizzas." : "Burgers.") : (canCookPizza ? "Pizzas." : "Nothing."));
     }
 
@@ -47,7 +47,7 @@ public class Chef {
             System.out.println(chef.getName()
                     + " | Salary: " + chef.getSalary()
                     + " | Height: " + chef.getHeight());
-            System.out.println(chef.getSkills());
+            System.out.println(chef.describeSkills());
             chef.trainingCamp();
         }
     }

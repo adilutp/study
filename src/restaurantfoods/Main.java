@@ -51,7 +51,7 @@ public class Main {
             System.out.print("Check skills - 1, Train chef - 2, Exit - 3: ");
             int choice = sc.nextInt();
             if(choice == 1){
-                System.out.println(userChef.getSkills());
+                System.out.println(userChef.describeSkills());
             }else if(choice == 2){
                 userChef.trainingCamp();
             } else if(choice == 3){
